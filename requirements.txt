@@ -1,0 +1,8 @@
+# Core dependencies for the research project.
+# Add exact versions after confirming the environment used for experiments.
+torch
+numpy
+faiss-cpu
+
+# Add the specific GeoFM / Vision Transformer dependencies used by your implementation.
+# For example, include transformers only if your code imports it.
